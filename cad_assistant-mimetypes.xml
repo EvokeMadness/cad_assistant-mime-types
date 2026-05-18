@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="model/step">
+    <comment xml:lang="en">STandard for Exchange of Product model data</comment>
+    <glob pattern="*.step"/>
+    <glob pattern="*.stp"/>
+  </mime-type>
+  <mime-type type="model/iges">
+    <comment xml:lang="en">Initial Graphics Exchange Specification</comment>
+    <glob pattern="*.iges"/>
+    <glob pattern="*.igs"/>
+  </mime-type>
+  <mime-type type="model/gltf+json">
+    <comment xml:lang="en">GL Transmission Format</comment>
+    <glob pattern="*.gltf"/>
+  </mime-type>
+  <mime-type type="model/gltf-binary">
+    <comment xml:lang="en">GL Transmission Format (Binary)</comment>
+    <glob pattern="*.glb"/>
+  </mime-type>
+  <mime-type type="model/x-brep">
+    <comment xml:lang="en">Boundary REPresentation</comment>
+    <glob pattern="*.brep"/>
+    <glob pattern="*.brp"/>
+  </mime-type>
+  <mime-type type="model/obj">
+    <comment xml:lang="en">OBJ Wavefront</comment>
+    <glob pattern="*.obj"/>
+  </mime-type>
+  <mime-type type="model/stl">
+    <comment xml:lang="en">STereoLithography</comment>
+    <glob pattern="*.stl"/>
+  </mime-type>
+</mime-info>
+
